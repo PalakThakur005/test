@@ -1,0 +1,248 @@
+body{
+    display: contents;
+}
+.container{
+    background-color: whitesmoke;
+    height: 65px;
+    width: 1220px;
+    display: flex;
+}
+h1{
+    margin-left: 10px;
+    color:#e42424;
+}
+.dropdown{
+    margin-left: 80px;
+    font-size: 13px;
+    display:inline-block;
+    position: relative;
+    font-weight: 200px;
+}
+.dropbtn{
+    height:65px;
+    width: 260px;
+    background-color: whitesmoke;
+    border:none;
+    font-size: 15px;
+    box-shadow: 0 0 10px #cecbcb;
+    z-index: 1;
+    cursor: pointer;
+}
+.dropbtn-content{
+    color: black;
+    cursor: pointer; 
+    height: 420px;
+    width: 200px;
+    display: none;
+    z-index: 1;
+    position: absolute;
+}
+.dropbtn-content li{
+    text-decoration: none;
+    color: black;
+    padding: 5px;
+    display: block;
+    margin-left: 30px;
+    margin-right: 50px;
+    border-radius: 5px;
+    width: 70px;
+    cursor: pointer;
+    text-align: center;
+}
+h1:hover{
+    color:#e42424;
+}
+.dropbtn-content li:hover{
+    background-color:#e42424 ;
+}
+.dropdown:hover .dropbtn-content{
+    display: block;
+}
+.dropdown:hover .dropbtn{
+   background-color: hwb(160 88% 9%);
+}
+.dropdown1{
+    font-size: 13px;
+    display:inline-block;
+    position: relative;
+    font-weight: 200px;
+}
+.dropbtn1{
+    height:65px;
+    width: 260px;
+    background-color: whitesmoke;
+    border:none;
+    font-size: 15px;
+    box-shadow: 0 0 10px #cecbcb;
+    z-index: 1;
+    cursor: pointer;
+}
+.dropbtn-content1{
+    color: black;
+    cursor: pointer; 
+    height: 420px;
+    width: 200px;
+    display: none;
+    z-index: 1;
+    position: absolute;
+}
+.dropbtn-content1 li{
+    text-decoration: none;
+    color: black;
+    padding: 5px;
+    display: block;
+    margin-left: 30px;
+    margin-right: 50px;
+    border-radius: 5px;
+    width: 100px;
+    cursor: pointer;
+    text-align: center;
+}
+.dropbtn-content1 li:hover{
+    background-color:#e42424 ;
+}
+.dropdown1:hover .dropbtn-content1{
+    display: block;
+}
+.dropdown1:hover .dropbtn1{
+   background-color: hwb(160 88% 9%);
+}
+.dropdown2{
+    font-size: 13px;
+    display:inline-block;
+    position: relative;
+    font-weight: 200px;
+}
+.dropbtn2{
+    height:65px;
+    width: 260px;
+    background-color: whitesmoke;
+    border:none;
+    font-size: 15px;
+    box-shadow: 0 0 10px #cecbcb;
+    z-index: 1;
+    cursor: pointer;
+}
+.dropbtn-content2{
+    color: black;
+    cursor: pointer; 
+    height: 420px;
+    width: 200px;
+    display: none;
+    z-index: 1;
+    position: absolute;
+}
+.dropbtn-content2 li{
+    text-decoration: none;
+    color: black;
+    padding: 5px;
+    display: block;
+    margin-left: 30px;
+    margin-right: 50px;
+    border-radius: 5px;
+    width: 70px;
+    cursor: pointer;
+    text-align: center;
+}
+.dropbtn-content2 li:hover{
+    background-color:#e42424 ;
+}
+.dropdown2:hover .dropbtn-content2{
+    display: block;
+}
+.dropdown2:hover .dropbtn2{
+   background-color: hwb(160 88% 9%);
+}
+.dropdown3{
+    font-size: 13px;
+    display:inline-block;
+    position: relative;
+    font-weight: 200px;
+}
+.dropbtn3{
+    height:65px;
+    width: 260px;
+    background-color: whitesmoke;
+    border:none;
+    font-size: 15px;
+    box-shadow: 0 0 10px #cecbcb;
+    z-index: 1;
+    cursor: pointer;
+}
+.container3{
+    height: 300px;
+    border-left: 4px solid rgb(206, 14, 14);
+    margin-top:3px ;
+}
+.container2{
+    width: 300px;
+    height: 200px;
+    padding-left: 30px;
+    margin-top: 70px;
+    margin-left: 75px;
+    display: inline-flex;
+}
+#top{
+    color: rgb(0,0,0);
+    font-size: 47px;
+    margin-left: 10px;
+}
+p{
+    font-size: 20px;
+    margin-left: 10px;
+}
+.btn1{
+    border: none;
+    border-radius: 20px;
+    margin-left: 30px;
+    margin-top: 20px;
+    height: 35px;
+    width: 100px;
+    background-color: rgb(210, 13, 13);
+    color: hsl(0, 0%, 91%);
+    box-shadow: 0 0 15px rgb(101, 101, 101);
+    cursor: pointer;
+}
+.btn2{
+    border: none;
+    border-radius: 20px;
+    margin-left: 30px;
+    margin-top: 20px;
+    height: 35px;
+    width: 100px;
+    background-color: whitesmoke;
+    color: rgb(203, 19, 19);
+    box-shadow: 0 0 15px rgb(101, 101, 101);
+    cursor: pointer; 
+}
+.container1{
+    display: inline-flex;
+    height: 310px;
+    width: 1270px;
+    margin-top: 0px;
+}
+.image{
+    display: inline-flex;
+    margin-left: 300px;
+    margin-top: 90px;
+}
+.bottom{
+    color: rgb(151, 7, 7);
+    margin-left: 15px;
+}
+#palak{
+    margin-top: 120px;
+    margin-left: 150px;
+}
+#preeti{
+    margin-top: 15px;
+    margin-left: 150px;    
+}
+.btn1:hover{
+    background-color: aliceblue;
+    color: rgb(203, 19, 19);
+}
+.btn2:hover{
+    background-color: rgb(203, 19, 19);
+    color: aliceblue;
+}

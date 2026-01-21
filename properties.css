@@ -1,0 +1,22 @@
+h1{
+    color:blue;
+     background-color: burlywood;
+     text-decoration-line:underline;
+     text-decoration-color: black;
+     text-decoration-style: dotted;
+     text-decoration-thickness: 6px;
+     text-indent: 30%;
+     text-shadow: 2px 2px whitesmoke;
+     direction: rtl;
+     unicode-bidi: plaintext;
+
+
+}
+p{
+    letter-spacing: 2px;
+    word-spacing: 30px;
+    word-spacing:-1px;
+    line-height: 500%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}

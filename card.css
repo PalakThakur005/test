@@ -1,0 +1,99 @@
+body{
+    Display: block;
+}
+.container{
+    background-color:whitesmoke;
+    width:260px;
+    height:600px;
+    border: 10px;
+    border-radius: 20px;
+    display: block;
+    display: inline-block;
+    box-shadow:0 0 15px grey;
+}
+.container1{
+    display: inline-block;
+    background-color:whitesmoke;
+    height: 620px;
+    width: 1300px;
+    justify-content: space-around;
+    display:flex;
+}
+.content{
+    display: grid;
+}
+#btn1{
+    background-color: olivedrab;
+    color:white;
+    width: 50px;
+    height: 30px;
+    border: none;
+    border-radius: 3px;
+    display: grid;
+    display:block;
+    cursor: pointer;
+    margin-left: 10px;
+}
+#btn2{
+    background-color: #ee07cb;
+    color:white;
+    width: 50px;
+    height: 30px;
+    border: none;
+    border-radius: 3px;
+    display: grid;  
+    display: block;
+    align-content: center;
+    cursor: pointer;
+    margin-left: 10px;
+}
+#btn3{
+        background-color:pink;
+        color:#b8078f;
+        width: 200px;
+        height: 30px;
+        border: none;
+        border-radius: 3px;
+        display: grid;  
+        display: block;
+        align-content: center;
+        cursor: pointer;
+        margin-left: 10px;
+}
+#btn4{
+    background-color:black ;
+    color:white;
+    width: 260px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    display: grid;  
+    display: block;
+    align-content: center;
+    cursor: pointer;
+}
+#btn1:hover{
+    background-color:olive;
+    color: black;
+} 
+#btn2:hover{
+    background-color:hsl(318, 59%, 68%);
+    color: black;
+} 
+#btn3:hover{
+    background-color: #a56b8c;
+    color: black;
+} 
+#btn4:hover{
+    background-color: #8e9393;
+    color: black;
+} 
+h2{
+    margin-left: 10px;
+}
+h4{
+    margin-left: 10px;
+}
+p{
+    margin-left: 10px;
+}
