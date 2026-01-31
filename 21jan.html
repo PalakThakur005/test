@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .content{
+        width: 43%;
+        margin: 20px auto;
+         /* background-color: rgb(225, 222, 222)  ; */
+         border-radius: 20px;
+         box-shadow: 0 5px 10px lightslategray;
+         padding: 28px 0;
+    }
+    .content h1{
+        text-align: center;
+        font-size: 24px;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+       
+    }
+    .label-sec{
+        min-width: 150px;
+        display: inline-block;
+      margin-bottom: 30px;
+    }
+    .form{
+        padding: 10px 76px;
+    }
+    .input-sec {
+    padding: 5px 24px;
+    outline: none;
+    border: none;
+    border-bottom: 1px solid #b4acac;
+    border-radius: 3px;
+    /* background-color: rgb(225, 222, 222); */
+}
+.submit {
+    padding: 11px 47px;
+    border-radius: 6px;
+    border: none;
+    box-shadow: 0 2px 13px gray;
+    background-color: #e5e0e0;
+    font-size: 15px;
+    font-weight: bold;
+    
+}
+.button{
+    padding: 0 196px;
+}
+.img {
+    padding: 0px 205px;
+}
+</style>
+<body>  
+        <div class="content">
+            <img class="img" src="https://cdn-icons-png.flaticon.com/128/5199/5199949.png">
+        <h1><b>Registration Form</b></h1>
+        <div class="form">
+        
+            <label class="label-sec">First Name :</label>
+            <input class="input-sec" type="text" id="">
+
+            <label class="label-sec">Last Name :</label>
+            <input class="input-sec" type="text" id="">
+
+            <label class="label-sec">Email ID :</label>
+            <input class="input-sec" type="email" id="">
+
+            <label class="label-sec">Password :</label>
+            <input class="input-sec" type="password" id="">
+
+            <label class="label-sec">Phone Number :</label>
+            <input class="input-sec" type="tel" maxlength="10" id="">
+
+            <label class="label-sec">Address :</label>
+            <input class="input-sec" type="address" id="">
+
+            <label class="label-sec">Gender :</label>
+            <input  type="radio" id="" name="gen">Male
+            <input  type="radio" id="" name="gen">Female
+            <input  type="radio" id="" name="gen">Other
+
+            <label class="label-sec">Feedback :</label>
+             <textarea  style="outline: none;border: none; border-bottom: 1px solid #b4acac; border-radius: 3px;"id="" name="" rows="1" cols="25"></textarea>
+
+            
+
+        </form>
+
+    </div>
+    <div class="button">
+        <button class="submit">Submit</button>
+        </div>
+        </div>
+</body>
+</html>

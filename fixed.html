@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Document</title>
+    <style>
+ .main {
+    height: 300px;
+    background-color: green;
+    width: 300px;
+    position: relative;
+}
+h3.content {
+    position: absolute;
+    top: 0;
+    background: red;
+    width: 100%;
+}
+h4.test::before {
+    content: "my name is fffff";
+    margin: 0 11px;
+}
+h4.test::after {
+    content: "\f2b6";
+    font: normal normal normal 14px / 1 FontAwesome;
+    color: red;
+    font-size: 60px;
+    margin: 0 26px;
+}
+h2::after {
+    content: "";
+    border-bottom: 2px solid red;
+    position: absolute;
+    width: 9%;
+    left: 0;
+    bottom: -15px;
+}
+    </style>
+</head>
+<body>
+    <div class="main">
+        <h3 class="content">main content</h3>
+    </div>
+
+    <div class="after-before">
+        <h4 class="test">about after before</h4>
+        <h2>ygjhj hjgkg</h2>
+    </div>
+</body>
+</html>

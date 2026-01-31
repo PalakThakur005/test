@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    .dark{
+        background-color: black;
+        color: white;
+    }
+    .light{
+        color: black;
+        background-color: white;
+    }
+  </style>
+  <body>
+    <button id="mode">Change mode</button>
+    <p>
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Animi assumenda
+      accusamus eveniet ullam error suscipit nostrum dolores, modi, maiores
+      laboriosam excepturi quisquam blanditiis. Iste quia incidunt laboriosam?
+      Hic, quas necessitatibus!
+    </p>
+
+    <script>
+      let mode = document.querySelector("#mode");
+      let body = document.querySelector("body");
+      let currmode = "dark";
+
+      mode.addEventListener("click", () => {
+        if (currmode === "dark") {
+          currmode = "light";
+          body.classList.add("light")
+           body.classList.remove("dark")
+        } else {
+          currmode = "dark";
+          body.classList.add("dark")
+           body.classList.remove("light")
+        }
+        console.log(currmode);
+      });
+    </script>
+  </body>
+</html>

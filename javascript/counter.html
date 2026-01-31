@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.button{
+background-color: powderblue;
+padding: 15px 20px;
+border-radius: 10px;
+cursor: pointer;
+}
+</style>
+<body style="background-color: black;color: white;display: flex;text-align: center;justify-content: center;height: 100vh;align-items: center;">
+    <div id="parent"></div>
+
+    <script>
+        let count=0;
+
+        let para=document.createElement('p');
+        para.textContent=`Counter : ${count}`;
+
+        let button1=document.createElement('button');
+       button1.textContent="Increment";
+       button1.classList.add("button")
+
+       let button2=document.createElement('button');
+       button2.textContent="Decrement";
+       button2.classList.add("button")
+
+       let parent=document.querySelector("#parent");
+       parent.append(para,button1,button2);
+
+       
+
+       button1.addEventListener('click',()=>{
+        count++;
+        para.textContent=`Counter : ${count}`;
+       })
+       button2.addEventListener('click',()=>{
+        count--;
+        para.textContent=`Counter : ${count}`;
+       })
+      
+    </script>
+</body>
+</html>

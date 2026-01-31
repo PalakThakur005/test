@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button id="btn1" >click me!</button>
+    
+
+
+    <input type="text" id="inp">
+
+    <script >
+        let btn=document.querySelector("#btn1")
+        btn.addEventListener("dblclick" ,() => {
+            console.log("btn is clicked twice")
+        })
+
+        
+        btn.addEventListener("keydown" ,() => {
+            console.log("key down")
+        })
+
+        
+        btn.addEventListener("keyup" ,() => {
+            console.log("key up")
+        })
+
+
+     
+
+
+document.getElementById("inp").addEventListener("keyup", (e) => {
+  console.log(e.target.value);
+});
+    </script>
+</body>
+</html>
