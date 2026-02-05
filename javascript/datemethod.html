@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let date= new Date();
+let hours=String(date.getHours()).padStart(2,"0")
+let seconds=String(date.getSeconds()).padStart(2,"0")
+let minutes=String(date.getMinutes()).padStart(2,"0")
+let time=`${hours}:${minutes}:${seconds}`;
+console.log(time)
+if(time>="6:00:00"&&time<="11:59:59"){
+ console.log("Good Morning guys ")
+}
+else if(time>="12:00:00"&&time<="15:59:59"){
+    console.log("Good Afternoon guys")
+}
+else if(time>="16:00:00"&&time<="19:59:59"){
+    console.log("Good Evening guys")
+}
+else if(time>="20:00:00"&&time<="23:59:59"){
+    console.log("GoodGood Night guys")
+}
+
+</script>
+</body>
+</html>

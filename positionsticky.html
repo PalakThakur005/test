@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sticky Navbar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+.mainnn{
+display: flex;
+  justify-content: space-between;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;                 
+  background-color: #794848;
+  color: rgb(252, 250, 250);
+  padding: 10px 30px;
+  
+  z-index: 1000;  
+  text-align: center;        
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar li {
+  cursor: pointer;
+  
+}
+.content {
+display: flex;
+width: 100%;
+/* border: 1px solid black; */
+justify-content: space-evenly;
+background-color:antiquewhite ;
+}
+.menu {
+    width: 35%;
+    /* text-align: center; */
+    padding: 50px 0;
+}
+.menu h1 {
+    font-size: 62px;
+    font-weight: 800;
+    font-family: ui-monospace;
+    color: #b93d54;
+    
+}
+.menu h3 {
+    font-size: 32px;
+    font-family: cursive;
+    color: #dc4c66;
+    font-weight: 800;
+}
+.menu p {
+    font-size: 14px;
+    font-family: serif;
+    color: #ce425b;
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+.menu button {
+   
+    border: none;
+    padding: 10px 23px;
+    border-radius: 17px;
+    font-size: 15px;
+   cursor: pointer; 
+    background-color: rgb(101, 48, 48);
+    color: #f5f1f1;
+} 
+
+.menu button:hover{
+   background-color: #ce425b;
+    color: white;
+}
+.img{
+  width: 30%;
+  padding-top: 30px;
+}
+.img img {
+    border-radius: 50%;
+    width: 350px;
+    height: 330px;
+    
+}
+.navbar img{
+  height: 40px;
+  width: 40px;
+}
+.site{
+  display: flex;
+}
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+</style>
+<body>
+
+ 
+  <nav class="navbar">
+    <div class="container">
+      <div class="mainnn">
+    <div class="site">
+      <img src="https://cdn-icons-png.freepik.com/512/18305/18305009.png">
+    <h2 style="padding-top: 7px; padding-left: 10px;">MySite</h2>
+
+</div>
+    <ul  style="padding-top: 7px; padding-left: 10px;">
+      <li>Home</li>
+      <li>About</li>
+      <li>Services</li>
+      <li>Contact</li>
+    </ul>
+    </div>
+    </div>
+  </nav>
+
+  
+  <div class="content">
+    <div class="menu">
+    <h1>Good Food Good Life</h1>
+    <h3>Party Drinks for You</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, labore obcaecati. Ab, facere nostrum accusamus tempora aperiam facilis voluptas perspiciatis reiciendis m
+      agni! Libero nisi nemo explicabo. Repellendus fuga rerum dolor!</p>
+      <button>Check Our Menu</button>
+      </div>
+      <div class="img">
+    <img src="https://img.freepik.com/free-photo/food-celebrating-world-tapas-day_23-2149361454.jpg?t=st=1770205648~exp=1770209248~hmac=838255e586f94c7fe2c2f2347d99592707ac19fded4fd810aada22cc4fdb2ac3">
+</div>
+</div>
+
+<div class="content">
+   <div class="img">
+    <img src="https://img.freepik.com/free-photo/food-celebrating-world-tapas-day_23-2149361454.jpg?t=st=1770205648~exp=1770209248~hmac=838255e586f94c7fe2c2f2347d99592707ac19fded4fd810aada22cc4fdb2ac3">
+</div>
+    <div class="menu">
+    <h1>Good Food Good Life</h1>
+    <h3>Healthy Drinks for You</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, labore obcaecati. Ab, facere nostrum accusamus tempora aperiam facilis voluptas perspiciatis reiciendis m
+      agni! Libero nisi nemo explicabo.   </p>
+      <button>Check Our Menu</button>
+      </div>
+     
+</div>
+
+<div class="content">
+    <div class="menu">
+    <h1>Good Food Good Life</h1>
+    <h3>Healthy Drinks for You</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, labore obcaecati. Ab, facere nostrum accusamus tempora aperiam facilis voluptas perspiciatis reiciendis m
+      agni! Libero nisi nemo explicabo. Repellendus fuga rerum dolor!</p>
+      <button>Check Our Menu</button>
+      </div>
+      <div class="img">
+    <img src="https://img.freepik.com/free-photo/food-celebrating-world-tapas-day_23-2149361454.jpg?t=st=1770205648~exp=1770209248~hmac=838255e586f94c7fe2c2f2347d99592707ac19fded4fd810aada22cc4fdb2ac3">
+</div>
+</div>
+
+
+
+</body>
+</html>

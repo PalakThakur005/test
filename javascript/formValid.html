@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+
+
+label{
+    display: inline-block;
+    min-width: 100px;
+    }
+
+    .para{
+        color:red;
+        font-size: 14px;
+    }
+</style>
+<body>
+    <div class="main">
+    <div id="form"></div>
+    </div>
+
+    <script>
+     
+
+     
+
+
+
+    let label1=document.createElement("label");
+    label1.textContent="First Name"
+    
+
+    let input1=document.createElement("input");
+    input1.type="text";
+    input1.id="fname";
+    input1.placeholder="First name!";
+    
+
+    let para1=document.createElement("p");
+    para1.className="para";
+
+    let br= document.createElement("br");
+    
+
+    let label2=document.createElement("label");
+    label2.textContent="Last Name";
+
+    let input2=document.createElement("input");
+    input2.type="text";
+    input2.id="lname";
+    input2.placeholder="Last name!"
+    
+
+    let para2=document.createElement("p");
+    para2.className="para";
+
+     let br1= document.createElement("br");
+    
+
+     let label3=document.createElement("label");
+    label3.textContent="Email ID";
+
+    let input3=document.createElement("input");
+    input3.type="text";
+    input3.id="email";
+    input3.placeholder=" Email ID!"
+    
+
+    let para3=document.createElement("p");
+    para3.className="para";
+
+
+     let br2= document.createElement("br");
+
+     let label4=document.createElement("label");
+    label4.textContent="Phone No.";
+
+    let input4=document.createElement("input");
+    input4.type="tel";
+    input4.id="phone";
+    input4.placeholder=" Phone number!"
+   
+
+    let para4=document.createElement("p");
+    para4.className="para";
+
+     let br3= document.createElement("br");
+
+     let label5=document.createElement("label");
+    label5.textContent="Password";
+
+    let input5=document.createElement("input");
+    input5.type="password";
+    input5.id="password";
+    input5.placeholder=" Password!"
+  
+
+    let br4= document.createElement("br");
+
+
+    let para5=document.createElement("p");
+    para5.className="para";
+
+
+   
+
+
+    let button=document.createElement("button");
+    button.textContent="Submit";
+    
+ button.addEventListener("click",()=>{
+if(!input1.value){
+  para1.textContent="Please enter your first name";
+}else{
+    para1.textContent="";
+}
+if(!input2.value){
+    para2.textContent="Please enter your last name";
+}else{
+      para2.textContent="";
+}
+if(!input3.value){
+    para3.textContent="Please enter your email ID";
+}else{
+      para3.textContent="";
+}
+if(!input4.value){
+    para4.textContent="Please enter your phone number";
+}else{
+      para4.textContent="";
+}
+if(!input5.value){
+    para5.textContent="Please enter your password";
+}else{
+      para5.textContent="";
+}
+
+
+ 
+
+    const obj={
+        firstName:input1.value,
+        lastName:input2.value,
+        emailID:input3.value,
+        phoneNo:input4.value,
+        password:input5.value
+    }
+    console.log(obj);
+
+
+    input1.value="";
+    input2.value="";
+    input3.value="";
+    input4.value="";
+    input5.value="";
+
+ })
+   
+
+    let parent=document.getElementById("form")
+    parent.append(label1,input1,br,para1,label2,input2,br1,para2,label3,input3,br2,para3,label4,input4,br3,para4,label5,input5,br4,para5,button)
+    </script>
+</body>
+</html>

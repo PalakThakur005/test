@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .main {
+    display: flex;
+    padding: 36px 110px;
+    gap: 50px;
+}
+    .chat-box {
+  width: 300px;
+  height: 100px;
+  border: 2px solid black;
+  padding: 10px;
+  overflow: auto;
+  font-family: Arial;
+ 
+}
+
+.chat-box1 {
+  width: 300px;
+  height: 100px;
+  border: 2px solid black;
+  padding: 10px;
+  overflow-y: scroll;
+  font-family: Arial;
+ 
+}
+.chat-box3 {
+  width: 300px;
+  height: 100px;
+  border: 2px solid black;
+  padding: 10px;
+  overflow-y: hidden;
+  font-family: Arial;
+ 
+}
+.chat-box5 {
+  width: 300px;
+  height: 270px;
+  border: 2px solid black;
+  padding: 10px;
+  overflow: auto;
+  font-family: Arial;
+ 
+}
+.chat-box4{
+  width: 300px;
+  height: 100px;
+  border: 2px solid black;
+  padding: 10px;
+  overflow-y: visible;
+  font-family: Arial;
+ 
+}
+
+</style>
+<body>
+    <div class="main">
+    <!--------------------auto property------------------------->
+    <h1>Auto property</h1>
+    <div class="chat-box">
+  <p>Hello </p>
+  <p>How are you?</p>
+  <p>This is a long message to show how overflow works inside a fixed box.</p>
+  <p>Another message...</p>
+  <p>More messages...</p>
+  <p>Keep adding text and you will see scroll </p>
+</div>
+
+ <div class="chat-box5">
+  <p>Hello </p>
+  <p>How are you?</p>
+  <p>This is a long message to show how overflow works inside a fixed box.</p>
+  <p>Another message...</p>
+  <p>More messages...</p>
+  <p>Keep adding text and you will see scroll </p>
+</div>
+</div>
+
+
+
+ 
+
+<div class="main">
+    <h1>Hidden property</h1>
+<!--------------------hidden property------------------------->
+    <div class="chat-box3">
+  <p>Hello </p>
+  <p>How are you?</p>
+  <p>This is a long message to show how overflow works inside a fixed box.</p>
+  <p>Another message...</p>
+  <p>More messages...</p>
+  <p>Keep adding text and you will see scroll </p>
+</div>
+</div>
+
+
+ <!--------------------scroll property------------------------->
+<div class="main">
+    <h1>Scroll property</h1>
+       <div class="chat-box1">
+  <p>Hello </p>
+  <p>How are you?</p>
+  <p>This is a long message to show how overflow works inside a fixed box.</p>
+  <p>Another message...</p>
+  <p>More messages...</p>
+  <p>Keep adding text and you will see scroll </p>
+</div>
+</div>
+
+
+
+<div class="main">
+    <h1>Visible property<br>
+    by default</h1>
+<!--------------------visible property------------------------->
+    <div class="chat-box4">
+  <p>Hello </p>
+  <p>How are you?</p>
+  <p>This is a long message to show how overflow works inside a fixed box.</p>
+  <p>Another message...</p>
+  <p>More messages...</p>
+  <p>Keep adding text and you will see scroll </p>
+</div>
+</div>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    form {
+      padding: 107px 484px;
+    }
+    label {
+      min-width: 87px;
+      display: inline-block;
+    }
+    p {
+      color: red;
+    }
+    div {
+      padding-left: 500px;
+      padding-bottom: 100px;
+    }
+  </style>
+  <body>
+    <form>
+      <label>First Name</label>
+      <input type="text" placeholder="first Name" id="fName" /><br />
+      <p id="para"></p>
+
+      <label>Last Name</label>
+      <input type="text" placeholder="Last Name" id="lName" /><br />
+      <p id="para1"></p>
+
+      <label>Email</label>
+      <input type="email" placeholder="Email" id="email" /><br />
+      <p id="para2"></p>
+
+      <label>Gender</label>
+      <input type="radio" name="gen" id="male" value="Male" />Male
+      <input type="radio" name="gen" id="female" value="Female" />Female
+      <input type="radio" name="gen" id="other" value="Other" />Other
+      <p id="para3"></p>
+      <button id="btn">Submit</button>
+    </form>
+
+    <script>
+      let para = document.querySelector("#para");
+      let para1 = document.querySelector("#para1");
+      let para2 = document.querySelector("#para2");
+      let para3 = document.querySelector("#para3");
+
+      let btn = document.querySelector("#btn");
+
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+
+        let fName = document.querySelector("#fName");
+        let firstname = fName.value;
+        let lName = document.querySelector("#lName");
+        let lastname = lName.value;
+        let email = document.querySelector("#email");
+        let emailid = email.value;
+        let malegender = document.querySelector("#male");
+        let male = malegender.checked;
+        let femalegender = document.querySelector("#female");
+        let female = femalegender.checked;
+        let other = document.querySelector("#other");
+        let others = other.checked;
+
+        if (!firstname) {
+          para.textContent = "!Enter your first name";
+        } else {
+          para.textContent = "";
+        }
+        if (!lastname) {
+          para1.textContent = "!Enter your last name";
+        } else {
+          para1.textContent = "";
+        }
+        if (!emailid) {
+          para2.textContent = "!Enter your email";
+        } else {
+          para2.textContent = "";
+        }
+        if (!male && !female && !others) {
+          para3.textContent = "!Select your gender";
+        } else {
+          para3.textContent = "";
+        }
+
+        let obj = {
+          FirstName: firstname,
+          LastName: lastname,
+          Email: emailid,
+          Gender: male ? "Male" : female ? "Female" : others ? "Other" : "",
+        };
+        console.log(obj);
+
+        fName.value = "";
+        lName.value = "";
+        email.value = "";
+        malegender.checked = false;
+        femalegender.checked = false;
+        other.checked = false;
+      });
+    </script>
+  </body>
+</html>
